@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101728" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/cairo.css" />
+  <title>تنزيل تطبيق حاسبة الشيفتات</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(180deg, #101728 0%, #0f172a 42%, #f1f5f9 42%, #f1f5f9 100%);
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 24px;
+      box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.28);
+      border: 1px solid #e2e8f0;
+      overflow: hidden;
+    }
+    .hero {
+      background: #101728;
+      color: #ffffff;
+      padding: 28px 22px 24px;
+      text-align: center;
+    }
+    .app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      border: 2px solid rgba(255, 255, 255, 0.12);
+      margin: 0 auto 14px;
+      display: block;
+    }
+    .title {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 900;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(20, 180, 125, 0.16);
+      border: 1px solid rgba(20, 180, 125, 0.4);
+      color: #34d399;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .body {
+      padding: 22px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: #14b47d;
+      color: #06281c;
+      box-shadow: 0 8px 20px -6px rgba(20, 180, 125, 0.55);
+      margin-bottom: 12px;
+    }
+    .btn-secondary {
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      font-size: 14px;
+    }
+    .steps {
+      margin-top: 20px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+    .steps h2 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      font-weight: 800;
+      color: #1e293b;
+    }
+    .steps ol {
+      margin: 0;
+      padding: 0 18px 0 0;
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.8;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="hero">
+      <img src="./icons/icon-192.png" alt="أيقونة حاسبة الشيفتات" class="app-icon" />
+      <h1 class="title">حاسبة الشيفتات</h1>
+      <p class="subtitle">كافتيريا LG - G - M - 4th floor</p>
+      <span class="badge">الإصدار 1.0.0 • يعمل بدون إنترنت • 885 KB</span>
+    </div>
+
+    <div class="body">
+      <a href="./ShiftCalculator-v1.0.0.apk" download="ShiftCalculator-v1.0.0.apk" class="btn btn-primary">
+        <span>تحميل تطبيق الأندرويد (APK)</span>
+      </a>
+
+      <a href="./index.html" class="btn btn-secondary">
+        <span>تجربة التطبيق مباشرة في المتصفح (أو للآيفون)</span>
+      </a>
+
+      <div class="steps">
+        <h2>طريقة التثبيت على الأندرويد:</h2>
+        <ol>
+          <li>اضغط على زر <strong>تحميل تطبيق الأندرويد (APK)</strong> بالأعلى.</li>
+          <li>افتح الملف بعد اكتمال التحميل واضغط <strong>تثبيت (Install)</strong>.</li>
+          <li>إذا طلب الهاتف الإذن، فعّل خيار <strong>السماح من هذا المصدر</strong>.</li>
+        </ol>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
